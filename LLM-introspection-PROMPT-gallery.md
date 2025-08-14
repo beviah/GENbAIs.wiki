@@ -1,3 +1,5 @@
+NOTE: in research we used a very structured prompt that yields responses much easier for parsing and aggregate analysis. Here is a place to share any prompt that provided useful insights about LLM biases. 
+
 # PROMPT 1
 
 ```
