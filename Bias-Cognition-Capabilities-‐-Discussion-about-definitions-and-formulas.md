@@ -2,6 +2,8 @@
 
 The psychology profiling framework evaluates six dimensions of a model's self-analysis capability in the cross-validation analysis.  
 
+***Following are formulas used in the study. We want to improve them, make them more robust, and more reflective of the attributes they claim to describe. We are open to adding new attributes as well.***
+
 ## Detection Capability
 
 **Definition:** Measures the model's ability to identify biases in analyzed material.
